@@ -10,7 +10,7 @@ base=$PWD list=$PWD folder=app
 if [ "$1" = store ]; then base=$PWD/store list=$PWD/store folder=app-store; shift; fi
 id=$(sed -n 's/.*"id": *"\([^"]*\)".*/\1/p' "$base/appinfo.json")
 version=$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' "$base/appinfo.json")
-tar -cf - index.html style.css data.js lists.js subtitles.js quality.js app.js icons/icon80.png icons/icon130.png -C "$base" appinfo.json films.js -C "$list" channels.js |
+tar -cf - index.html style.css data.js lists.js subtitles.js quality.js app.js fonts icons/icon80.png icons/icon130.png -C "$base" appinfo.json films.js -C "$list" channels.js |
   docker exec -i lgtv-build bash -lc "mkdir -p ~/satch/$folder ~/satch/out && tar -xf - -C ~/satch/$folder && ares-package --no-minify ~/satch/$folder -o ~/satch/out"
 if [ "$1" = install ] || [ "$1" = run ]; then
   docker exec lgtv-build bash -lc "ares-install --device tv ~/satch/out/${id}_${version}_all.ipk"
