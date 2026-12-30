@@ -1,0 +1,269 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="20.it" tvg-country="IT" tvg-language="Italian" group-title="General" satellites="hotbird" height="1080",20
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="247BoxTV.ir" tvg-country="IR" tvg-language="Farsi" group-title="General",247 Box TV
+https://hls.247box.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="4FunKids.pl" tvg-country="PL" tvg-language="Polish" group-title="Kids" satellites="hotbird" height="1080",4 Fun Kids
+https://stream.4fun.tv:8889/hls/4fk.m3u8
+#EXTINF:-1 tvg-id="4FunTV.pl" tvg-country="PL" tvg-language="Polish" group-title="Music" satellites="hotbird" height="1080",4 Fun TV
+https://stream.4fun.tv:8888/hls/4f.m3u8
+#EXTINF:-1 tvg-id="4UTV.tr" tvg-country="TR" tvg-language="Farsi" group-title="General",4U TV
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-country="QA" tvg-language="Arabic" group-title="News" satellites="astra1,astra2,hotbird,turksat",Al Jazeera Arabic
+https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
+#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-country="QA" tvg-language="English" group-title="News" satellites="astra1,astra2,hotbird,turksat" height="1080",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa" tvg-country="QA" tvg-language="Arabic" group-title="News" satellites="hotbird" height="1080",Al Jazeera Mubasher
+https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
+#EXTINF:-1 tvg-id="AlMahdiTV.us" tvg-country="US" tvg-language="Farsi" group-title="Faith" height="1080",Al-Mahdi TV
+https://iptv.almahditv.com/almahditv/playlist.m3u8
+#EXTINF:-1 tvg-id="Alarabiya.ae" tvg-country="AE" tvg-language="Arabic" group-title="News" satellites="hotbird,nilesat" height="1080",Alarabiya
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Antena3CNN.ro" tvg-country="RO" tvg-language="Romanian" group-title="News" satellites="astra1,hotbird",Antena 3 CNN
+https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de" tvg-country="DE" tvg-language="German" group-title="Culture and documentary" satellites="astra1" height="1080" subtitles="de",ARD-alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@World" tvg-country="KR" tvg-language="English" group-title="News" satellites="astra1,astra2,hotbird" height="1080",Arirang TV English
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AVAFamily.ir" tvg-country="IR" tvg-language="Farsi" group-title="Kids" height="1080",AVA Family
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AvangTV.us" tvg-country="US" tvg-language="Farsi" group-title="Music",Avang TV
+https://hls.avang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-country="UK" tvg-language="English" group-title="News" satellites="astra1,astra2,hotbird,nilesat,turksat" height="720",BBC News
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8
+#EXTINF:-1 tvg-id="BBCPersian.uk" tvg-country="UK" tvg-language="Farsi" group-title="News" satellites="hotbird" height="720" name-fa="بی‌بی‌سی فارسی",BBC Persian
+https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/mobile_wifi_main_hd_abr_v2.m3u8
+#EXTINF:-1 tvg-id="BeJoykids.it" tvg-country="IT" tvg-language="Italian" group-title="Kids" satellites="hotbird" height="1080",BeJoy.kids
+https://stream.paroledivita.org/bejoy.m3u8
+#EXTINF:-1 tvg-id="BFMTV.fr" tvg-country="FR" tvg-language="French" group-title="News" satellites="astra1,hotbird" height="540",BFM TV
+https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-country="US" tvg-language="English" group-title="News" satellites="astra1,astra2,hotbird,turksat" height="720",Bloomberg TV
+https://bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-id="Boing.it" tvg-country="IT" tvg-language="Italian" group-title="Kids" satellites="hotbird" height="720",Boing
+https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="Canale5.it" tvg-country="IT" tvg-language="Italian" group-title="General" satellites="hotbird" height="1080",Canale 5
+https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn" tvg-country="CN" tvg-language="English" group-title="News" satellites="astra1,hotbird,turksat" height="1080",CGTN
+https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="CGTNArabic.cn" tvg-country="CN" tvg-language="Arabic" group-title="News" satellites="hotbird",CGTN Arabic
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-country="CN" tvg-language="English" group-title="Culture and documentary" satellites="astra1,hotbird,turksat" height="1080",CGTN Documentary
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="Channel8.iq" tvg-country="IQ" tvg-language="Kurdish" group-title="News" satellites="hotbird" height="1080",Channel8
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="Cine34.it" tvg-country="IT" tvg-language="Italian" group-title="Films and series" satellites="hotbird" height="1080",Cine34
+https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="CiraTV.de" tvg-country="DE" tvg-language="Kurdish" group-title="General" satellites="hotbird,nilesat" height="1080",Cira TV
+https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
+#EXTINF:-1 tvg-id="DasErste.de" tvg-country="DE" tvg-language="German" group-title="General" satellites="astra1,hotbird" height="1080" subtitles="de",Das Erste
+https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
+#EXTINF:-1 tvg-id="DW.de@Arabic" tvg-country="DE" tvg-language="Arabic" group-title="News" satellites="astra1,hotbird" height="1080" subtitles="en",DW Arabic
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+#EXTINF:-1 tvg-id="DW.de@English" tvg-country="DE" tvg-language="English" group-title="News" satellites="astra1,hotbird" height="1080" subtitles="en",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="DW.de@Russian" tvg-country="DE" tvg-language="Russian" group-title="News" satellites="astra1,hotbird" height="1080" subtitles="en",DW Russian
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 tvg-id="DW.de@Espanol" tvg-country="DE" tvg-language="Spanish" group-title="News" satellites="astra1,hotbird" height="1080" subtitles="en",DW Spanish
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-id="EdessaTV.tr" tvg-country="TR" tvg-language="Turkish" group-title="General" satellites="turksat" height="1080",Edessa TV
+https://canli.edessatv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Ekoturk.tr" tvg-country="TR" tvg-language="Turkish" group-title="News" satellites="turksat" height="720",Ekoturk
+https://cdn.ekoturk.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="EQUtv.it" tvg-country="IT" tvg-language="Italian" group-title="Sport" satellites="hotbird" height="576",EQUtv
+https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
+#EXTINF:-1 tvg-id="ErfanHalghehTV.ca" tvg-country="CA" tvg-language="Farsi" group-title="Faith" name-fa="عرفان حلقه",Erfan Halgheh TV
+https://hls.erfanhalgheh.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-country="FR" tvg-language="English" group-title="News" satellites="astra1,astra2,hotbird,turksat" height="720",Euronews English
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1 tvg-id="FinestTV.de" tvg-country="DE" tvg-language="German" group-title="Music" satellites="hotbird",Finest TV
+https://media.finest.tv/hls/live.m3u8
+#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-country="FR" tvg-language="Arabic" group-title="News" satellites="astra1,astra2,hotbird,nilesat,turksat",France 24 Arabic
+https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="France24.fr@English" tvg-country="FR" tvg-language="English" group-title="News" satellites="astra1,astra2,hotbird,nilesat,turksat",France 24 English
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="France24.fr@French" tvg-country="FR" tvg-language="French" group-title="News" satellites="astra1,astra2,hotbird,nilesat,turksat",France 24 French
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-country="FR" tvg-language="Spanish" group-title="News" satellites="astra1,astra2,hotbird,nilesat,turksat",France 24 Spanish
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="GanjeHozourTV.us" tvg-country="US" tvg-language="Farsi" group-title="General" height="1080" name-fa="گنج حضور",Ganj e Hozour TV
+https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GBNews.uk" tvg-country="UK" tvg-language="English" group-title="News" satellites="astra2,nilesat" height="1080" subtitles="en",GB News
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-gbnewsnz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="GODTV.uk" tvg-country="UK" tvg-language="English" group-title="Faith" satellites="astra2,hotbird" height="1080",GOD TV
+https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
+#EXTINF:-1 tvg-id="GREATromance.uk" tvg-country="UK" tvg-language="English" group-title="Films and series" satellites="astra2" height="1080" subtitles="en",GREAT! romance
+https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="hrfernsehen.de" tvg-country="DE" tvg-language="German" group-title="General" satellites="astra1" height="1080" subtitles="de",hr-fernsehen
+https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
+#EXTINF:-1 tvg-id="HSEExtra.de" tvg-country="DE" tvg-language="German" group-title="Shopping" satellites="astra1" height="1080",HSE Extra
+https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
+#EXTINF:-1 tvg-id="HSETrend.de" tvg-country="DE" tvg-language="German" group-title="Shopping" satellites="astra1" height="576",HSE Trend
+https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
+#EXTINF:-1 tvg-id="INews.iq" tvg-country="IQ" tvg-language="Arabic" group-title="News" satellites="nilesat" height="720",I News
+https://live.i-news.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ICnet1.ca" tvg-country="CA" tvg-language="Farsi" group-title="Faith",ICnet 1
+https://icnet1hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ICnet2.ca" tvg-country="CA" tvg-language="Farsi" group-title="Faith",ICnet 2
+https://icnet2hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="icnet3.ca" tvg-country="CA" tvg-language="Farsi" group-title="Faith",icnet 3
+https://ic3hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="IranInternational.uk" tvg-country="UK" tvg-language="Farsi" group-title="News" satellites="hotbird" height="1080" name-fa="ایران اینترنشنال",Iran International
+https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
+#EXTINF:-1 tvg-id="IranJewishTV.ir" tvg-country="IR" tvg-language="Farsi" group-title="Faith" height="720",Iran Jewish TV
+http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
+#EXTINF:-1 tvg-id="IranNationalRevolutionTV.us" tvg-country="US" tvg-language="Farsi" group-title="General",Iran National Revolution TV
+https://hls.irannrtv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="IraneFardaTV.uk" tvg-country="UK" tvg-language="Farsi" group-title="News" name-fa="ایران فردا",IraneFarda TV
+https://iranefardalive.com/stream/live.m3u8
+#EXTINF:-1 tvg-id="Iris.it" tvg-country="IT" tvg-language="Italian" group-title="General" satellites="hotbird" height="1080",Iris
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="JinTV.nl" tvg-country="NL" tvg-language="Kurdish" group-title="Culture and documentary" satellites="hotbird",Jin TV
+https://live.jintv.org/medialive/jintv.m3u8
+#EXTINF:-1 tvg-id="KanalJadid.uk" tvg-country="UK" tvg-language="Farsi" group-title="General" name-fa="کانال جدید",Kanal Jadid
+https://kjhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="KanshiTV.uk" tvg-country="UK" tvg-language="Hindi" group-title="Faith" satellites="astra2" height="720",Kanshi TV
+https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
+#EXTINF:-1 tvg-id="KICCTV.uk" tvg-country="UK" tvg-language="English" group-title="Faith" satellites="hotbird" height="1080",KICC TV
+https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
+#EXTINF:-1 tvg-id="KiKA.de" tvg-country="DE" tvg-language="German" group-title="Kids" satellites="astra1" height="1080" subtitles="de",KiKA
+https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
+#EXTINF:-1 tvg-id="Kurdsat.iq" tvg-country="IQ" tvg-language="Kurdish" group-title="General" satellites="hotbird,nilesat" height="1080",Kurdsat
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 tvg-id="KurdsatNews.iq" tvg-country="IQ" tvg-language="Kurdish" group-title="News" satellites="nilesat" height="1080",Kurdsat News
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+#EXTINF:-1 tvg-id="La5.it" tvg-country="IT" tvg-language="Italian" group-title="General" satellites="hotbird" height="1080",La5
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="MaahTV.my" tvg-country="MY" tvg-language="Farsi" group-title="Films and series",Maah TV
+https://hls.maahtv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MarjaeyatTVPersian.iq" tvg-country="IQ" tvg-language="Farsi" group-title="Faith" height="1080",Marjaeyat TV Persian
+https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCPersia.ae" tvg-country="AE" tvg-language="Farsi" group-title="General" height="1080",MBC Persia
+https://hls.mbcpersia.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MetaFilmTV.ir" tvg-country="IR" tvg-language="Farsi" group-title="Films and series",Meta Film TV
+https://metafilmhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MihanTV.ir" tvg-country="IR" tvg-language="Farsi" group-title="News" height="1080" name-fa="میهن",Mihan TV
+https://iptv.mihantv.com/mihantv/playlist.m3u8
+#EXTINF:-1 tvg-id="NationalIranianCongressTV.us" tvg-country="US" tvg-language="Farsi" group-title="News",National Iranian Congress TV
+https://tv.iraniancongress.com/stream/tv.m3u8
+#EXTINF:-1 tvg-id="NavahangTV.fi" tvg-country="FI" tvg-language="Farsi" group-title="Music" name-fa="نواهنگ",Navahang TV
+https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-country="JP" tvg-language="Japanese" group-title="News" satellites="astra1,astra2,hotbird" height="1080" subtitles="en",NHK World-Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="Now70s.uk@SD" tvg-country="UK" tvg-language="English" group-title="Music" satellites="astra2" height="720",Now 70s
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Now80s.uk@SD" tvg-country="UK" tvg-language="English" group-title="Music" satellites="astra2" height="1080",Now 80s
+https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Now90s00s.uk" tvg-country="UK" tvg-language="English" group-title="Music" satellites="astra2" height="1080",Now 90s00s
+https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
+#EXTINF:-1 tvg-id="NOWRock.uk@SD" tvg-country="UK" tvg-language="English" group-title="Music" satellites="astra2" height="1080",NOW Rock
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OireachtasTV.ie" tvg-country="IE" tvg-language="Irish" group-title="News" satellites="astra2" height="720",Oireachtas TV
+https://oirtv.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OmanTV.om" tvg-country="OM" tvg-language="Arabic" group-title="General" satellites="hotbird,nilesat" height="360",Oman TV
+https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="OXIRTV.ir" tvg-country="IR" tvg-language="Farsi" group-title="General",OXIR TV
+https://hls.oxir.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PalestineAlYawm.lb" tvg-country="LB" tvg-language="Arabic" group-title="News" satellites="nilesat" height="720",Palestine Al Yawm
+https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
+#EXTINF:-1 tvg-id="PanjabTV.uk" tvg-country="UK" tvg-language="English" group-title="Faith" satellites="astra2" height="1080",Panjab TV
+https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8
+#EXTINF:-1 tvg-id="ParolediVita.it" tvg-country="IT" tvg-language="Italian" group-title="Faith" satellites="hotbird" height="1080" subtitles="ar,de,en,es,fr,hi,it,pt,ro,ru,sq,zh",Parole di Vita
+https://stream.paroledivita.org/paroledivita.m3u8
+#EXTINF:-1 tvg-id="PayamTV.iq" tvg-country="IQ" tvg-language="Kurdish" group-title="News" satellites="nilesat" height="1080",Payam TV
+https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
+#EXTINF:-1 tvg-id="PayameArameshTV.us" tvg-country="US" tvg-language="Farsi" group-title="Faith" name-fa="پیام آرامش",Payame Aramesh TV
+https://hls.keshishhamid.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PBCTapeshTV.us" tvg-country="US" tvg-language="Farsi" group-title="General" height="1080" name-fa="تپش",PBC Tapesh TV
+https://iptv.tapesh.tv/tapesh/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTV.tr" tvg-country="TR" tvg-language="Turkish" group-title="General" satellites="turksat" height="1080",Power TV
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-country="TR" tvg-language="Turkish" group-title="General" satellites="turksat" height="1080",PowerTurk TV
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PressTV.ir" tvg-country="IR" tvg-language="English" group-title="News" satellites="hotbird,nilesat",Press TV
+https://live.presstv.co.uk/hls/presstv.m3u8
+#EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-country="QA" tvg-language="Arabic" group-title="General" satellites="hotbird,nilesat" height="1080",Qatar Television
+https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
+#EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-country="QA" tvg-language="Arabic" group-title="General" satellites="nilesat" height="1080",Qatar Television 2
+https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
+#EXTINF:-1 tvg-id="QVC.uk" tvg-country="UK" tvg-language="English" group-title="Shopping" satellites="astra2" height="540",QVC
+https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
+#EXTINF:-1 tvg-id="QVCBeauty.uk" tvg-country="UK" tvg-language="English" group-title="Shopping" satellites="astra2" height="540",QVC Beauty
+https://qvcuk-live.akamaized.net/hls/live/2097112/qby/master.m3u8
+#EXTINF:-1 tvg-id="QVCStyle.uk" tvg-country="UK" tvg-language="English" group-title="Shopping" satellites="astra2" height="540",QVC Style
+https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8
+#EXTINF:-1 tvg-id="RadioItaliaTV.it" tvg-country="IT" tvg-language="Italian" group-title="Music" satellites="hotbird" height="576",Radio Italia TV
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
+#EXTINF:-1 tvg-id="RaheNejatTV.us" tvg-country="US" tvg-language="Farsi" group-title="Faith" name-fa="راه نجات",Rahe Nejat TV
+https://hls.rahenejat.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RevelationTV.uk" tvg-country="UK" tvg-language="English" group-title="Faith" satellites="astra2" height="720",Revelation TV
+https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
+#EXTINF:-1 tvg-id="RonahiTV.sy" tvg-country="SY" tvg-language="Arabic" group-title="General" satellites="hotbird,nilesat" height="1080",Ronahi TV
+https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
+#EXTINF:-1 tvg-id="RudawTV.iq" tvg-country="IQ" tvg-language="Kurdish" group-title="News" satellites="hotbird,nilesat" height="1080",Rudaw TV
+https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
+#EXTINF:-1 tvg-id="SilkWay.kz" tvg-country="KZ" tvg-language="Kazakh" group-title="General" satellites="hotbird" height="1080",Silk Way
+https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
+#EXTINF:-1 tvg-id="SkyNewsArabia.ae" tvg-country="AE" tvg-language="Arabic" group-title="News" satellites="astra2,hotbird,nilesat" height="1080",Sky News Arabia
+https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it" tvg-country="IT" tvg-language="Italian" group-title="Sport" satellites="hotbird" height="1080",Sportitalia
+https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+#EXTINF:-1 tvg-id="SRFernsehen.de" tvg-country="DE" tvg-language="German" group-title="General" satellites="astra1" height="720" subtitles="de",SR Fernsehen
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+#EXTINF:-1 tvg-id="SterkTV.be" tvg-country="BE" tvg-language="Kurdish" group-title="News" satellites="hotbird" height="1080",Sterk TV
+https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-country="UK" tvg-language="English" group-title="Sport" satellites="nilesat" height="1080" subtitles="en",Strongman Champions League
+https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SudanTV.sd" tvg-country="SD" tvg-language="Arabic" group-title="General" satellites="hotbird,nilesat" height="384",Sudan TV
+https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-country="DE" tvg-language="German" group-title="General" satellites="astra1" height="720",tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-id="TBNNejatTV.ir" tvg-country="IR" tvg-language="Farsi" group-title="General" satellites="hotbird" name-fa="نجات",TBN Nejat TV
+https://hls.nejat.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-country="TR" tvg-language="Turkish" group-title="News" satellites="turksat",TGRT Haber
+https://canli.tgrthaber.com/tgrt.m3u8
+#EXTINF:-1 tvg-id="TinTV.us" tvg-country="US" tvg-language="Farsi" group-title="General" height="720",Tin TV
+https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
+#EXTINF:-1 tvg-id="TMTV.us" tvg-country="US" tvg-language="Farsi" group-title="General",TM TV
+https://hls.tmtv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TopCrime.it" tvg-country="IT" tvg-language="Italian" group-title="Films and series" satellites="hotbird" height="1080",Top Crime
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr" tvg-country="FR" tvg-language="French" group-title="Music" satellites="astra1,turksat" height="1080",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-country="TR" tvg-language="Turkish" group-title="General" satellites="turksat" height="1440",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTArabi.tr" tvg-country="TR" tvg-language="Arabic" group-title="News" satellites="hotbird,nilesat,turksat" height="1440",TRT Arabi
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-country="TR" tvg-language="Turkish" group-title="General" satellites="turksat" height="1440",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-country="TR" tvg-language="Turkish" group-title="Kids" satellites="turksat" height="1440",TRT Cocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-country="TR" tvg-language="Turkish" group-title="News" satellites="turksat" height="1440",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-country="TR" tvg-language="Kurdish" group-title="General" satellites="nilesat,turksat" height="1440",TRT Kurdi
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-country="TR" tvg-language="Turkish" group-title="Music" satellites="turksat" height="1440",TRT Muzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-country="TR" tvg-language="Turkish" group-title="General" satellites="turksat" height="1440",TRT Turk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-country="TR" tvg-language="English" group-title="News" satellites="astra1,astra2,hotbird,nilesat,turksat" height="1440",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TVDen.tr" tvg-country="TR" tvg-language="Turkish" group-title="General" satellites="turksat",TV Den
+http://canli.tvden.com.tr/hls/live.m3u8
+#EXTINF:-1 tvg-id="TV2000.it" tvg-country="IT" tvg-language="Italian" group-title="Faith" satellites="hotbird" height="1080",TV2000
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-country="FR" tvg-language="French" group-title="General" satellites="astra1,hotbird,turksat" height="1080" subtitles="de,en,es,fr,nl,ro,ru",TV5Monde Europe
+https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8
+#EXTINF:-1 tvg-id="TVAVicenza.it" tvg-country="IT" tvg-language="Italian" group-title="General" satellites="hotbird" height="720",TVA Vicenza
+http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
+#EXTINF:-1 tvg-id="UniNettunoUniversityTV.it" tvg-country="IT" tvg-language="Italian" group-title="General" satellites="hotbird" height="720",UniNettuno University TV
+https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
+#EXTINF:-1 tvg-id="VoATVPersian.us" tvg-country="US" tvg-language="Farsi" group-title="News" satellites="hotbird" height="1080" name-fa="صدای آمریکا",VOA Persian
+https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
+#EXTINF:-1 tvg-id="WDR1Live.de" tvg-country="DE" tvg-language="German" group-title="General" satellites="astra1" height="720" subtitles="de",WDR 1 Live
+https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
+#EXTINF:-1 tvg-id="YourTimeTV.ir" tvg-country="IR" tvg-language="Farsi" group-title="General" height="1080",YourTime TV
+https://live.yourtime.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ZagrosTV.iq" tvg-country="IQ" tvg-language="Arabic" group-title="General" satellites="nilesat" height="1080",Zagros TV
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
+#EXTINF:-1 tvg-id="ZarokTV.tr" tvg-country="TR" tvg-language="Kurdish" group-title="General" satellites="nilesat,turksat" height="1080",Zarok TV
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8

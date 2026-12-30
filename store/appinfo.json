@@ -1,0 +1,16 @@
+{
+  "id": "local.app.satellitechannels.store",
+  "version": "0.5.0",
+  "vendor": "Personal project",
+  "type": "web",
+  "main": "index.html",
+  "title": "Satellite Channels",
+  "appDescription": "Plays the TV channels of your own list",
+  "icon": "icons/icon80.png",
+  "largeIcon": "icons/icon130.png",
+  "iconColor": "#0D2658",
+  "bgColor": "#06112E",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "requiredACG": []
+}

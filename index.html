@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satellite Channels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Vazirmatn:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage" data-glass="balanced">
+  <div class="sky" id="skyA"></div>
+  <div class="sky" id="skyB"></div>
+  <main id="view" tabindex="-1"></main>
+  <div class="edge"></div>
+  <header class="topbar">
+    <nav class="tabs glass" id="tabs" aria-label="Main"></nav>
+    <div class="clock" id="clock"></div>
+    <div class="filters glass" id="filters" role="group" aria-label="Filters" hidden></div>
+  </header>
+  <section id="player" hidden aria-label="Player"></section>
+  <div id="layer" hidden></div>
+</div>
+<script src="data.js"></script>
+<script src="channels.js"></script>
+<script src="films.js"></script>
+<script src="lists.js"></script>
+<script src="subtitles.js"></script>
+<script src="quality.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
