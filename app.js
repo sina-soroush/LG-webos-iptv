@@ -31,7 +31,7 @@ const country = (c) => (c.c ? regions.of(c.c === 'UK' ? 'GB' : c.c) : 'Other');
 const tongue = new Intl.DisplayNames(['en'], { type: 'language' });
 
 // ---- Settings ----------------------------------------------------------
-const VERSION = '0.5.0';
+const VERSION = '0.5.1';
 const BUILT = [...CHANNELS]; // empty in the store version
 const PREFS = { // key: label, default, [value, name] pairs
   glass: ['Glass effect', 'balanced', [['clear', 'Clear'], ['balanced', 'Balanced'], ['solid', 'Solid']]],
@@ -233,7 +233,7 @@ function live(quick) {
   if (plain()) {
     const keys = ['lang', 'type'], list = sift(CHANNELS, keys), box = el('div', { class: 'groups' });
     setFilters(choicePill('lang', CHANNELS, keys), choicePill('type', CHANNELS, keys), pill('sort', GROUP_BY, SHORT));
-    view.append(el('div', { class: 'page' }, head('Live TV', lead(plural(list.length)))), box);
+    view.append(el('div', { class: 'page over' }, head('Live TV', lead(plural(list.length)))), box);
     fill(box, list, true, quick); return;
   }
   const arc = emptyArc();
@@ -320,7 +320,7 @@ function farsi(quick) {
   const all = CHANNELS.filter((c) => c.l === 'Farsi'), list = sift(all, ['type']), box = el('div', { class: 'groups' });
   if (!all.length) { view.append(el('div', { class: 'page' }, head('Farsi', lead('Your channel list names no Farsi channels.')))); return; }
   setFilters(choicePill('type', all, ['type']), pill('sort', GROUP_BY.filter(([k]) => k !== 'Language'), SHORT));
-  view.append(el('div', { class: 'page' }, head('Farsi', lead(plural(list.length) + (plain() ? '' : ', from satellites and from the internet')))), box);
+  view.append(el('div', { class: 'page over' }, head('Farsi', lead(plural(list.length) + (plain() ? '' : ', from satellites and from the internet')))), box);
   fill(box, list, false, quick);
 }
 function mine() {
@@ -386,7 +386,7 @@ function settings() {
       row('list', 'My list', `${state.list.length} saved`, () => ask('Empty my list?', 'This removes every saved channel from the list.', 'Keep it', 'Empty', () => {
         state.list = []; store.set('myList', []); tell('list', '0 saved');
       })))),
-  el('p', { class: 'about' }, `Version ${VERSION} with ${CHANNELS.length || 'no'} channels.${origin}${Films.available ? ' Films come from IMVBox on YouTube.' : ''}`)));
+  el('div', { class: 'foot' }, el('p', { class: 'about' }, `Version ${VERSION} with ${CHANNELS.length || 'no'} channels.${origin}${Films.available ? ' Films come from IMVBox on YouTube.' : ''}`), btn('act', 'Privacy', privacySheet, { 'data-key': 'privacy' }))));
 }
 const PAGES = { live, farsi, films, mine, search, settings };
 function go(tab, keep) {
@@ -443,9 +443,23 @@ function listSheet(mode) { // explains the list or asks for its address, and sta
   }
   state.back = document.activeElement; layer.className = 'dim';
   layer.replaceChildren(el('div', { class: 'sheet small list glass', role: 'dialog', 'aria-label': title }, el('h2', {}, title),
-    el('p', {}, auto ? 'The app downloads a list of links to free channels from GitHub and looks for a newer one when it starts. The channels belong to their broadcasters, who didn’t make this list. Some don’t play in every country.' : 'Type the web address of an M3U list. The app keeps it on this TV and looks for a newer one when it starts.'),
+    el('p', {}, auto ? 'The app downloads a list of links to free channels from GitHub and looks for a newer one when it starts. GitHub then sees this TV’s internet address. The channels belong to their broadcasters, who didn’t make this list. Some don’t play in every country.' : 'Type the web address of an M3U list. The app keeps it on this TV and looks for a newer one when it starts.'),
     field, note, el('div', { class: 'acts' }, btn('act', auto ? 'Not now' : 'Cancel', back), btn('act', auto ? 'Turn on Auto' : 'Load the list', run, { 'data-key': 'load' }))));
   layer.hidden = false; (field || $('.act', layer)).focus();
+}
+function privacySheet() {
+  const from = document.activeElement, films = Films.available, part = (title, text) => [el('h3', {}, title), el('p', {}, text)];
+  state.back = from; layer.className = 'dim';
+  layer.replaceChildren(el('div', { class: 'sheet small policy glass', role: 'dialog', 'aria-label': 'Privacy' }, el('h2', {}, 'Privacy'),
+    ...part('What the maker of this app gets', 'Nothing. There is no account, no advertising and no tracking.'),
+    ...part('What stays on this TV', `Your settings, your saved channels, the last channel and your channel list${films ? ', and where you stopped in films' : ''}. The app keeps them until you delete them.`),
+    ...part('Who sees this TV’s internet address', `The server of each channel you open, as with any website. With Auto also GitHub in the USA, where the public list is kept. With your own list also the server you chose.${films ? ' With films also YouTube.' : ''}`),
+    ...part('Questions', 'github.com/sina-soroush/LG-webos-iptv'),
+    el('div', { class: 'acts' }, btn('act', 'Close', back), btn('act', 'Delete all data', () => {
+      back();
+      ask('Delete all data?', 'The app forgets your settings, your saved channels and your channel list, and starts as new.', 'Keep it', 'Delete', () => { try { localStorage.clear(); } catch { /* private mode */ } location.reload(); });
+    }, { 'data-key': 'erase' }))));
+  layer.hidden = false; $('.act', layer).focus();
 }
 const askToClose = () => ask('Close the app?', '', 'Keep watching', 'Close', () => window.close());
 function closeLayer() { layer.hidden = true; layer.replaceChildren(); }
@@ -544,10 +558,10 @@ function setSubtitles(code) {
 const barAway = () => $('.bar', player)?.classList.contains('away');
 function showBar(stay) {
   const bar = $('.bar', player); if (!bar) return;
-  const was = barAway(); bar.classList.remove('away');
+  const was = barAway(); bar.classList.remove('away'); player.classList.add('up'); // subtitles move above the bar
   if (was || !bar.contains(document.activeElement)) ($('[data-key="again"]', bar) || $('.next', bar)).focus({ preventScroll: true });
   clearTimeout(now.bar);
-  if (!stay) now.bar = setTimeout(() => { if (now && layer.hidden && !now.video.paused) { bar.classList.add('away'); document.activeElement?.blur(); } else if (now) showBar(); }, barTime());
+  if (!stay) now.bar = setTimeout(() => { if (now && layer.hidden && !now.video.paused) { bar.classList.add('away'); player.classList.remove('up'); document.activeElement?.blur(); } else if (now) showBar(); }, barTime());
 }
 function zap(step) {
   const { order, c } = now, i = order.indexOf(c.id);
@@ -684,7 +698,7 @@ function move(dir) {
     return;
   }
   if (from.dataset.sat && dir === 'up' && filterBar.childElementCount) { all.find((e) => filterBar.contains(e)).focus({ preventScroll: true }); return; }
-  const a = from.getBoundingClientRect();
+  const a = from.getBoundingClientRect(), columns = from.closest('.panels, .foot'); // in Settings, up and down stay in their column
   let best = null, score = Infinity;
   for (const e of all) {
     if (e === from) continue;
@@ -696,7 +710,7 @@ function move(dir) {
     const off = across ? Math.max(0, b.top - a.bottom, a.top - b.bottom) : Math.max(0, b.left - a.right, a.left - b.right);
     if (across && off > 0) continue;
     const mid = across ? Math.abs(b.top + b.height / 2 - a.top - a.height / 2) : Math.abs(b.left + b.width / 2 - a.left - a.width / 2);
-    const v = gap * 3 + off * 2 + mid * 0.4;
+    const v = gap * 3 + off * 2 + mid * 0.4 + (columns && !across && off > 0 ? 1e4 : 0);
     if (v < score) { score = v; best = e; }
   }
   if (best && tabs.contains(best) && !tabs.contains(from)) best = $('[aria-current]', tabs);

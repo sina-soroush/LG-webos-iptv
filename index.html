@@ -21,6 +21,10 @@
   <section id="player" hidden aria-label="Player"></section>
   <div id="layer" hidden></div>
 </div>
+<script>
+// Plain old code on purpose: TVs from before 2022 can't read the scripts below and would stay blank.
+if (!Element.prototype.replaceChildren) document.body.insertAdjacentHTML('beforeend', '<div style="position:fixed;left:0;top:42%;width:100%;text-align:center;color:#fff;font:600 48px sans-serif">This app needs an LG TV with webOS 22 or newer.</div>');
+</script>
 <script src="data.js"></script>
 <script src="channels.js"></script>
 <script src="films.js"></script>

@@ -12,9 +12,12 @@ const Quality = (() => {
   const attr = (line, name) => line.match(new RegExp(`[:,]${name}=("[^"]*"|[^,]*)`))?.[1].replace(/"/g, '');
 
   async function read(url) {
-    const r = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(5000) });
-    if (!r.ok) throw new Error(String(r.status));
-    return parse(await r.text(), r.url);
+    const stop = new AbortController(), limit = setTimeout(() => stop.abort(), 5000);
+    try {
+      const r = await fetch(url, { cache: 'no-store', signal: stop.signal });
+      if (!r.ok) throw new Error(String(r.status));
+      return parse(await r.text(), r.url);
+    } finally { clearTimeout(limit); }
   }
   // sizes: largest first, empty when there is nothing to choose. apart: the sound is a separate stream.
   function parse(text, base) {
